@@ -6,7 +6,9 @@ The idea behind these projects—**PureGNSS**, **PureRF**, and **PureAcoustic**�
 2. A desire to learn more about programming and signal processing, and to demonstrate how far we can push the boundaries of what people think their pocket computers are capable of.
 
 To be clear, upwards of 90% of the programming for these applications was done by Gemini and Antigravity in Android Studio. I merely built the projects into APKs and made a few bug fixes here and there. I don't claim to know a whole lot about programming in Kotlin/JS, nor do I know much about signal processing (mainly used in PureAcoustic as a Fast Fourier Transform), but I know a good deal about Arduinos and computer hardware—and I am actively trying to learn so that one day I can build cool stuff like this on my own.
----
+
+
+------------------------------------------------------------------------------------------------------------------------
 **PureAcoustic** is an audio spectrum analyser. It's main plot view can be adjusted according to the frequencies you want to analyse. It displays the primary frequency and decibel intensity as a separate data readouts. Currently, it supports audio frequencies of 20Hz - 24kHz. Tested to be accurate upto 22kHz. It is a useful tool for analysing environmental noise, machines etc. where in utilising the highly sensitive microphones of higher end phones, we can visualise audio signals that we may not even be able to hear.
 
 It also has support to change the input mic between different onboard microphones as well as support for external microphones. Additionally it has a waterfall spectrogram and a hold option.
