@@ -31,7 +31,11 @@ Build System: Gradle Kotlin DSL (build.gradle.kts, settings.gradle.kts, libs.ver
 Architecture:
 
 data/ — models, sensor telemetry, altitude fusion logic, and track storage
+service/ — background tracking service
 
+ui/ — theme and individual readout panes
+
+Android Hardware APIs: Onboard microphones/external wired/wireless microphones(no external servers or internet required for live telemetry)
 ## Install or Build
 
 ### Option 1: Download the APK (Easiest)
@@ -45,8 +49,4 @@ data/ — models, sensor telemetry, altitude fusion logic, and track storage
    git clone [https://github.com/Sharan-CRC/PureAcoustic.git](https://github.com/Sharan-CRC/PureAcoustic.git)
 
 
-service/ — background tracking service
 
-ui/ — theme and individual readout panes
-
-Android Hardware APIs: Onboard GNSS/location receiver and barometric pressure sensor (no external servers or internet required for live telemetry)
