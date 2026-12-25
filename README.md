@@ -32,6 +32,19 @@ Architecture:
 
 data/ — models, sensor telemetry, altitude fusion logic, and track storage
 
+## Install or Build
+
+### Option 1: Download the APK (Easiest)
+1. Go to the **Releases** section on the right side of this GitHub page.
+2. Download the latest `.apk` file onto your Android phone.
+3. Open the file to install it (you may need to allow **Install from unknown sources** for your browser or file manager).
+
+### Option 2: Build It Yourself
+1. Clone or download this repository:
+   ```bash
+   git clone [https://github.com/Sharan-CRC/PureAcoustic.git](https://github.com/Sharan-CRC/PureAcoustic.git)
+
+
 service/ — background tracking service
 
 ui/ — theme and individual readout panes
